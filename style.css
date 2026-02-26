@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: beige;
+}
+
+header {
+    background-color: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap; /* passe à la ligne si écran petit */
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+}
+
+ul {
+    padding-left: 20px;
+}
